@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "generated": "2026-11-27T03:02:10.623560841Z",
+  "commit": "352cb67817d5496f93e766d572c10c5dd260b43d",
+  "base": "https://raw.githubusercontent.com/tidusvn05/okbot-apps/352cb67817d5496f93e766d572c10c5dd260b43d/apps",
+  "apps": [
+    {
+      "name": "hello-tasks",
+      "version": "0.1.0",
+      "api": 1,
+      "okbot": ">=0.14",
+      "title": {
+        "en": "Hello tasks",
+        "vi": "Chào việc"
+      },
+      "description": {
+        "en": "A sample app: greets you and counts your open tasks.",
+        "vi": "App mẫu: chào bạn và đếm việc chưa xong."
+      },
+      "permissions": [
+        "me",
+        "tasks:read"
+      ],
+      "files": {
+        "app.js": "ee2b745c115abbaca6d60bd896736e05a265cd52a47e0eb4930332f98d3a1522",
+        "app.toml": "beee69eb5c711ae1763dcbf9be53413989858232d437670a0e74912e8b154a85",
+        "index.html": "ccae3b6e4bb322c269bc853594c12038ac122122e853e31cf802675066ab29b9"
+      }
+    }
+  ]
+}
